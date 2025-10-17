@@ -1,0 +1,20 @@
+# Dossiers et fichiers temporaires
+__pycache__/
+.env
+.venv/
+.idea/
+
+# Modèles IA volumineux
+*.bin
+*.onnx
+*.ckpt
+
+# Données lourdes
+data/
+models/
+
+# Fichiers système
+*.log
+*.tmp
+.DS_Store
+
